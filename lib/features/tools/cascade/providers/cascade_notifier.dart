@@ -334,7 +334,6 @@ class CascadeNotifier extends ChangeNotifier {
     if (_state.activeCascade == null) return;
 
     final updatedBeats = List<CascadeBeat>.from(_state.activeCascade!.beats);
-    if (newIndex > oldIndex) newIndex -= 1;
     final item = updatedBeats.removeAt(oldIndex);
     updatedBeats.insert(newIndex, item);
 

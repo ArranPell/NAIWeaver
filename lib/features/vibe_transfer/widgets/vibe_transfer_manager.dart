@@ -67,7 +67,6 @@ class _VibeTransferManagerState extends State<VibeTransferManager> {
   }
 
   Future<void> _reorderSaved(int oldIndex, int newIndex) async {
-    if (newIndex > oldIndex) newIndex--;
     final reordered = List<SavedVibeTransfer>.from(_savedVibes);
     final item = reordered.removeAt(oldIndex);
     reordered.insert(newIndex, item);
@@ -337,7 +336,7 @@ class _VibeTransferManagerState extends State<VibeTransferManager> {
                 physics: const NeverScrollableScrollPhysics(),
                 buildDefaultDragHandles: false,
                 itemCount: _savedVibes.length,
-                onReorder: _reorderSaved,
+                onReorderItem: _reorderSaved,
                 proxyDecorator: (child, index, animation) => Material(
                   color: Colors.transparent,
                   elevation: 4,

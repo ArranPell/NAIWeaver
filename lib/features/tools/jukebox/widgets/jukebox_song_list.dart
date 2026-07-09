@@ -229,7 +229,7 @@ class JukeboxQueue extends StatelessWidget {
         shrinkWrap: true,
         physics: const NeverScrollableScrollPhysics(),
         itemCount: jukebox.queue.length,
-        onReorder: jukebox.reorderQueue,
+        onReorderItem: jukebox.reorderQueue,
         itemBuilder: (context, index) {
           final song = jukebox.queue[index];
           final isCurrent = jukebox.currentSong != null && song.id == jukebox.currentSong!.id;

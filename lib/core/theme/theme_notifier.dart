@@ -262,7 +262,6 @@ class ThemeNotifier extends ChangeNotifier {
 
   // — Section order —
   Future<void> reorderSections(int oldIndex, int newIndex) async {
-    if (newIndex > oldIndex) newIndex--;
     final item = _sectionOrder.removeAt(oldIndex);
     _sectionOrder.insert(newIndex, item);
     await _prefs.setSettingsSectionOrder(_sectionOrder);

@@ -42,7 +42,6 @@ class AlbumService {
   }
 
   void reorderAlbum(int oldIndex, int newIndex) {
-    if (oldIndex < newIndex) newIndex--;
     final album = _albums.removeAt(oldIndex);
     _albums.insert(newIndex, album);
     _saveAlbums();

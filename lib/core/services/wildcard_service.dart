@@ -182,7 +182,6 @@ class WildcardService {
   }
 
   Future<void> reorderWildcard(int oldIndex, int newIndex) async {
-    if (newIndex > oldIndex) newIndex--;
     final item = _wildcardNames.removeAt(oldIndex);
     _wildcardNames.insert(newIndex, item);
     _customOrder = List<String>.from(_wildcardNames);

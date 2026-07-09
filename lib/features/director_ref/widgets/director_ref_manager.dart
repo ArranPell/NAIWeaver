@@ -65,7 +65,6 @@ class _DirectorRefManagerState extends State<DirectorRefManager> {
   }
 
   Future<void> _reorderSaved(int oldIndex, int newIndex) async {
-    if (newIndex > oldIndex) newIndex--;
     final reordered = List<SavedDirectorRef>.from(_savedRefs);
     final item = reordered.removeAt(oldIndex);
     reordered.insert(newIndex, item);
@@ -330,7 +329,7 @@ class _DirectorRefManagerState extends State<DirectorRefManager> {
                 physics: const NeverScrollableScrollPhysics(),
                 buildDefaultDragHandles: false,
                 itemCount: _savedRefs.length,
-                onReorder: _reorderSaved,
+                onReorderItem: _reorderSaved,
                 proxyDecorator: (child, index, animation) => Material(
                   color: Colors.transparent,
                   elevation: 4,

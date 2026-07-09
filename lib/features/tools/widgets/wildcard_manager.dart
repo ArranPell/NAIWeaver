@@ -160,7 +160,7 @@ class _WildcardManagerState extends State<WildcardManager> {
             child: ReorderableListView.builder(
               buildDefaultDragHandles: false,
               itemCount: state.files.length,
-              onReorder: notifier.reorderFiles,
+              onReorderItem: notifier.reorderFiles,
               proxyDecorator: (child, index, animation) {
                 return Material(
                   color: t.surfaceHigh,

@@ -56,8 +56,8 @@ class BeatTimeline extends StatelessWidget {
                     child: child,
                   );
                 },
-                onReorder: (oldIndex, newIndex) {
-                  if (oldIndex < beats.length && newIndex <= beats.length) {
+                onReorderItem: (oldIndex, newIndex) {
+                  if (oldIndex < beats.length && newIndex < beats.length) {
                      notifier.reorderBeats(oldIndex, newIndex);
                   }
                 },

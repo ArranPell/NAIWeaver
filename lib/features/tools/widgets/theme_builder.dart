@@ -664,7 +664,7 @@ class _ThemeBuilderState extends State<ThemeBuilder> {
             physics: const NeverScrollableScrollPhysics(),
             buildDefaultDragHandles: false,
             itemCount: order.length,
-            onReorder: themeNotifier.reorderSections,
+            onReorderItem: themeNotifier.reorderSections,
             proxyDecorator: (child, index, animation) {
               return Material(
                 color: t.surfaceHigh,

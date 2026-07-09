@@ -226,7 +226,7 @@ class _StyleEditorContentState extends State<_StyleEditorContent> {
             child: ReorderableListView.builder(
               buildDefaultDragHandles: false,
               itemCount: state.styles.length,
-              onReorder: notifier.reorderStyles,
+              onReorderItem: notifier.reorderStyles,
               proxyDecorator: (child, index, animation) {
                 return Material(
                   color: t.surfaceHigh,

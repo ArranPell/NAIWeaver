@@ -196,7 +196,6 @@ class StyleNotifier extends ChangeNotifier {
   }
 
   Future<void> reorderStyles(int oldIndex, int newIndex) async {
-    if (newIndex > oldIndex) newIndex--;
     final updatedStyles = List<PromptStyle>.from(_state.styles);
     final item = updatedStyles.removeAt(oldIndex);
     updatedStyles.insert(newIndex, item);

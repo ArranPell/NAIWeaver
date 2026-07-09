@@ -446,7 +446,6 @@ class JukeboxNotifier extends ChangeNotifier {
   }
 
   void reorderQueue(int oldIndex, int newIndex) {
-    if (oldIndex < newIndex) newIndex--;
     final item = _queue.removeAt(oldIndex);
     _queue.insert(newIndex, item);
     // Update current index

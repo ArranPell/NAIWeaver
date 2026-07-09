@@ -597,7 +597,7 @@ class _GalleryScreenState extends State<GalleryScreen> {
                 elevation: 4,
                 child: child,
               ),
-              onReorder: (oldIndex, newIndex) {
+              onReorderItem: (oldIndex, newIndex) {
                 // Index 0 is "All" (not reorderable), albums start at index 1
                 if (oldIndex == 0 || newIndex == 0) return;
                 gallery.reorderAlbum(oldIndex - 1, newIndex - 1);
